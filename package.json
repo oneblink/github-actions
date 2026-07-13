@@ -30,7 +30,7 @@
   },
   "homepage": "https://github.com/oneblink/github-actions#readme",
   "keywords": [],
-  "license": "ISC",
+  "license": "MIT",
   "main": "index.js",
   "repository": {
     "type": "git",
